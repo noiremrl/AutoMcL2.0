@@ -1,0 +1,219 @@
+<html>
+<head>
+<title> AutoMcL </title>
+<style>
+body{
+background-image: url("car.jpg");
+}
+header{
+font-size: 37px;
+font-family: serif;
+text-align: center;
+font-weight: bold;
+color: white;
+}
+
+nav{
+display: inline-block;
+display: flex;
+justify-content: center;
+}
+a{
+    color: blue;
+    text-shadow: 0 0 10px blue;
+    color: white;
+    text-decoration: none;
+    font-size: 18px;  
+	margin-left: 80px;
+	margin-right: 40px;
+    font-family: serif;
+}
+
+main{
+font-size: 27px;
+font-family: serif;
+text-align: center;
+color: white;
+margin-top: 50px;
+}
+.car1{
+    display: inline-block;
+    transition: 0.3s;
+img:hover;
+    transform: scale(1.1);
+    width: 700px;
+    cursor: pointer; 
+    box-shadow: 0 0 20px 5px blue;
+	margin-top: 50px;
+    text-align: left;
+}
+.c1{
+    display: inline-block;
+    vertical-align: center;
+    max-width: 500px;
+    margin-left: 20px;
+}
+.car2:hover{
+    display: inline-block;
+    transition: 0.3s;
+    transform: scale(1.1);
+    width: 700px;
+    cursor: pointer; 
+    box-shadow: 0 0 20px 5px blue;
+	margin-top: 50px;
+    text-align: left;
+}
+.c2{
+    display: inline-block;
+
+    max-width: 500px;
+    margin-left: 20px;
+}
+
+.t{
+border: 2px solid white;
+}
+
+.au{
+border: 2px solid blue;
+}
+
+.hed{
+border-left: 3px solid white;
+border-right: 3px solid white;
+}
+
+.pr{
+width: 250px;
+margin: auto;
+text-align: center;
+}
+
+footer {
+  text-align: center;                 
+  color: white; 
+}
+
+footer a {
+  color: blue;              
+  text-decoration: none;
+  font-weight: bold;
+}
+
+footer a:hover {
+  text-decoration: underline; 
+}
+
+</style>
+</head>
+<body>
+<header> <h1 class="hed"> AUTOMCL - CATALOG </h1>
+</header>
+<br>
+<nav>
+  <a href="https://www.mercedes-benz.com" target="_blank">Mercedes</a>
+  <a href="https://www.porsche.com" target="_blank">Porsche</a>
+  <a href="https://www.ferrari.com" target="_blank">Ferrari</a>
+  <a href="https://www.mclaren.com" target="_blank">McLaren</a>
+  <a href="https://www.koenigsegg.com" target="_blank">Koenigsegg</a>
+  <a href="https://www.toyota.com" target="_blank">Toyota</a>
+  <a href="https://www.audi.com" target="_blank">Audi</a>
+  <a href="https://jetourglobal.com" target="_blank">Jetour</a>
+</nav>
+
+<br>
+<main> <h6> Чтобы заказать автомобиль, Вам необходимого пройти авторизацию </h6>
+<form class="pr"> <input type="text" placeholder="Ваш логин"> 
+<br>
+<input type="password" placeholder="Ваш пароль">
+<br>
+<button>Отправить</button>
+<br>
+ </form>
+<br>
+<h4> Представляем Вашему вниманию несколько лучших автомобилей нового времени </h4>
+<p class="au">
+<a href="#mercedes">Mercedes</a>
+<a href="#koenigsegg">Koenigsegg</a>
+<a href="#porsche">Porsche</a>
+<a href="#toyota">Toyota</a>
+
+
+<section id="mercedes"> <h2> Mercedes-Benz</h2>
+<img class="car1" src="Mercedes.jpg">
+
+<h5 class="t"> Элитный немецкий седан с премиальной отделкой,
+высокой мощностью и передовыми технологиями безопасности.
+<br>
+Мощность: 450–600 л.с.
+<br>
+Разгон 0–100 км/ч: 4.5 сек
+<br>
+Максимальная скорость: 250 км/ч </h5>
+</section>
+
+<br><br>
+
+<section id="koenigsegg"> <h2> Koenigsegg Jesko Absolut</h2>
+<img class="car2" src="Absolut.jpg">
+<h5 class="t"> Шведский гиперкар, один из самых быстрых автомобилей в мире.
+<br>
+Мощность: 1600 л.с.
+<br>
+Разгон 0–100 км/ч: 2.5 сек
+<br>
+Максимальная скорость: более 480 км/ч </h5>
+</section>
+
+<br> <br>
+
+<section id="porsche"> <h2> Porsche</h2>
+<img class="car1" src="Porsche.jpg!d">
+<h5 class="t">
+Porsche — легендарный немецкий спортивный автомобиль, известный своим
+уникальным дизайном, высокой скоростью и отличной управляемостью.
+<br>
+Автомобили Porsche сочетают в себе роскошь, современные технологии
+и мощные двигатели.
+<br>
+Мощность: 380–650 л.с.
+<br>
+Разгон 0–100 км/ч: 2,7–4,0 сек
+<br>
+Максимальная скорость: до 330 км/ч
+</h5>
+</section>
+
+<br><br>
+
+
+<section id="toyota"> <h2>Toyota</h2>
+<img class="car1" src="Toyota.jpeg">
+<h5 class="t">
+Toyota — один из крупнейших японских автопроизводителей,
+<br>
+известный своей надежностью, экономичностью и современными технологиями.
+<br>
+Автомобили Toyota подходят как для города, так и для дальних поездок,
+обеспечивая комфорт и безопасность водителя.
+<br>
+Мощность: 120–300 л.с.
+<br>
+Разгон 0–100 км/ч: 7–10 сек
+<br>
+Максимальная скорость: до 210 км/ч
+</h5>
+</section>
+
+</main>
+
+<footer>
+<br> <br> <br>
+<h3> Для связи с разработчиком переходите<a href="razrab.html" target="_blank">сюда</a>
+<br>
+Все права защищены
+<br>
+Дизайн и разработка — команда Razrab </h3>
+</footer>
+
+</html>
